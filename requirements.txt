@@ -1,0 +1,7 @@
+Django>=5.0
+gunicorn
+asgiref
+whitenoise
+dj-database-url
+psycopg2-binary
+python-dotenv
